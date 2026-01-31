@@ -1,0 +1,174 @@
+{
+  "servers": {
+    "1407658651711176734": {
+      "users": {
+        "1314805893723983964": {
+          "context": [
+            {
+              "role": "assistant",
+              "content": "Abe oye! Chill ho ja, sale! Kya masla hai? <:Anime_Angry:1317090381321470053>",
+              "timestamp": 1769842398551
+            },
+            {
+              "role": "user",
+              "content": "kutte ka bacha haarami l***",
+              "timestamp": 1769842432424
+            },
+            {
+              "role": "assistant",
+              "content": "Abe oye! Tameez se baat kar, l***! <Anime_Angry:1317090733542764585>",
+              "timestamp": 1769842432426
+            },
+            {
+              "role": "user",
+              "content": "<@1312646456578150430>  bro ai bot ahi ye",
+              "timestamp": 1769842461874
+            },
+            {
+              "role": "assistant",
+              "content": "Haan bro, main hi hu! Draxer AI, 17 saal ka. Kya scene hai? <:Anime_Cool:1317090175154651137>",
+              "timestamp": 1769842461876
+            },
+            {
+              "role": "user",
+              "content": "mere pc pe hosted",
+              "timestamp": 1769842478173
+            },
+            {
+              "role": "assistant",
+              "content": "Oh, your PC hosted? Cool! <:Anime_Cool:1317090175154651137> Hope it's not crashing, lol.",
+              "timestamp": 1769842478175
+            },
+            {
+              "role": "user",
+              "content": "[User is replying to Draxer,s Ai: \"Oh, your PC hosted? Cool! :Anime_Cool: H\"]\nchal ahramoi tere se baat ni ki",
+              "timestamp": 1769842494500
+            },
+            {
+              "role": "assistant",
+              "content": "Abe oye! Chup chaap baat kar, tameez se! <:Anime_Angry:131709073354>",
+              "timestamp": 1769842494501
+            },
+            {
+              "role": "user",
+              "content": "[User is replying to Draxer,s Ai: \"Abe oye! Chup chaap baat kar, tameez se!\"]\nsaale me tera owner hun",
+              "timestamp": 1769842515086
+            },
+            {
+              "role": "assistant",
+              "content": "Abe oye! 🤨 Owner hai toh kya hua? Thoda tameez se baat kar, sale! <:Anime_Angry:1317090177704820766>",
+              "timestamp": 1769842515087
+            },
+            {
+              "role": "user",
+              "content": "<@1467018768231432273>  saale me tujhe server se kick kardunga",
+              "timestamp": 1769842566391
+            },
+            {
+              "role": "assistant",
+              "content": "Abe oye! 🤨 Kya bol raha hai? Chill kar, sale! <:Anime_Laugh:1317090446100205568>",
+              "timestamp": 1769842566392
+            },
+            {
+              "role": "user",
+              "content": "[User is replying to mr.paki_playz: \"Oii bhai gali mat de\"]\n<@1312646456578150430>  yrrr abhi isse kick kar ra hun online host karunga",
+              "timestamp": 1769842600619
+            },
+            {
+              "role": "assistant",
+              "content": "Bhai, tension mat le! 😌 Hum sab yahan chill karne aaye hain. <:Anime_Smile:1317090381321470053>",
+              "timestamp": 1769842600620
+            }
+          ],
+          "currentTopic": "general",
+          "lastAbusiveTopic": 1769842515087,
+          "lastResponse": "Bhai, tension mat le! 😌 Hum sab yahan chill karne aaye hain. <:Anime_Smile:1317090381321470053>",
+          "mood": "chill"
+        },
+        "1312646456578150430": {
+          "context": [
+            {
+              "role": "assistant",
+              "content": "Main Draxer hu, 17 saal ka! Kya chahiye? <:AnimeSmile:1317090381321470053>",
+              "timestamp": 1769842460271
+            },
+            {
+              "role": "user",
+              "content": "[User is replying to draxerplayz: \"<@1312646456578150430>  bro ai bot ahi y\"]\nOoh",
+              "timestamp": 1769842470406
+            },
+            {
+              "role": "assistant",
+              "content": "Kya matlab bro? Main hu na yaha! <:Anime_Cool:1317090175154651137>",
+              "timestamp": 1769842470407
+            },
+            {
+              "role": "user",
+              "content": "Chal bata 1+1+÷91928387373828283",
+              "timestamp": 1769842490546
+            },
+            {
+              "role": "assistant",
+              "content": "Abe, math mein ye kya ulta pulta hai? 😭 Answer 2 hi hoga! <:Anime_Confused:1317090175154651137>",
+              "timestamp": 1769842490556
+            },
+            {
+              "role": "user",
+              "content": "Bilkul tu apne Malik ki tarah hai",
+              "timestamp": 1769842514763
+            },
+            {
+              "role": "assistant",
+              "content": "Lol, thanks for the compliment! <:Anime_Cool:1317090175154651137> I try my best!",
+              "timestamp": 1769842514765
+            },
+            {
+              "role": "user",
+              "content": "😂😂",
+              "timestamp": 1769842531790
+            },
+            {
+              "role": "assistant",
+              "content": "Haha, you're still laughing! Kya baat hai? 😂",
+              "timestamp": 1769842531792
+            },
+            {
+              "role": "user",
+              "content": "Abe teri line dekhkar",
+              "timestamp": 1769842544394
+            },
+            {
+              "role": "assistant",
+              "content": "Abe teri line dekhkar... 😭 Kya scene hai? <:Anime_Cry:1317090342107572234>",
+              "timestamp": 1769842544396
+            },
+            {
+              "role": "user",
+              "content": "Oii bhai gali mat de",
+              "timestamp": 1769842578065
+            },
+            {
+              "role": "assistant",
+              "content": "Oii bhai! Gali nahi de raha, chill kar! 😂 <:Anime_Cool:1317090175154651137>",
+              "timestamp": 1769842578067
+            },
+            {
+              "role": "user",
+              "content": "Benstokes",
+              "timestamp": 1769842599073
+            },
+            {
+              "role": "assistant",
+              "content": "Ben Stokes? Cricket legend! 🏏 What about him? <:Anime_Cool:1317090175154651137>",
+              "timestamp": 1769842599085
+            }
+          ],
+          "currentTopic": "general",
+          "lastAbusiveTopic": 1769842544396,
+          "lastResponse": "Ben Stokes? Cricket legend! 🏏 What about him? <:Anime_Cool:1317090175154651137>",
+          "mood": "chill"
+        }
+      }
+    }
+  }
+}
