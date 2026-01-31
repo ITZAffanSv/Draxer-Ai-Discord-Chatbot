@@ -13,7 +13,7 @@ const BOT_CONFIG = {
     country: "Pakistan",
     city: "Lahore",
     
-    creator: "Draxer Codes",
+    creator: "Draxer Developments",
     creatorMention: "<@1314805893723983964>",
     youtubeChannel: "https://www.youtube.com/@DraxerPlaYz",
     

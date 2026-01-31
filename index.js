@@ -210,7 +210,7 @@ client.on("interactionCreate", async (interaction) => {
 
 // Status
 const statuses = [
-    { name: "TuZhi Codes", type: 0 },
+    { name: "Draxer Development", type: 0 },
     { name: "AI Active", type: 3 },
 ];
 
